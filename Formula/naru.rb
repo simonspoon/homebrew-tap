@@ -1,27 +1,27 @@
 class Naru < Formula
   desc "Local-first workspace for planning and running work with Claude Code agents"
   homepage "https://github.com/simonspoon/naru"
-  version "2.33.0"
+  version "2.34.0"
   license "MIT"
   revision 1
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/simonspoon/naru/releases/download/v2.33.0/naru-darwin-arm64"
-      sha256 "f4f9a0483bdfac118273b7045d98c033d7e9dfcee91ebcc13f8c7988f6913fe7"
+      url "https://github.com/simonspoon/naru/releases/download/v2.34.0/naru-darwin-arm64"
+      sha256 "b9f282a322656159f0659c6cda37504f424d3cd5677995cedc7ebdb6bd6102df"
     else
-      url "https://github.com/simonspoon/naru/releases/download/v2.33.0/naru-darwin-amd64"
-      sha256 "28b4bb3f3d2ec6f60b66beecc1c37b5729f73526d1d0254c7bce1b385b20a310"
+      url "https://github.com/simonspoon/naru/releases/download/v2.34.0/naru-darwin-amd64"
+      sha256 "01407b0ba2b7dc626916345d120d5fdfdc7a8d343e95b654fbd80e618d1148f8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/simonspoon/naru/releases/download/v2.33.0/naru-linux-arm64"
-      sha256 "41f2f621baa1d622d0d02ef47fd6c18db56cdc9d6446f6a3e538dae56afe548f"
+      url "https://github.com/simonspoon/naru/releases/download/v2.34.0/naru-linux-arm64"
+      sha256 "483e1e4ab84cf71d91c25f5888ddf6b18c057a8034aead9d68c070bf48b13bee"
     else
-      url "https://github.com/simonspoon/naru/releases/download/v2.33.0/naru-linux-amd64"
-      sha256 "b88f12b67e2a0dcdfd3c8247e7696aaa959eb33a3d2623143a48bca48215eec7"
+      url "https://github.com/simonspoon/naru/releases/download/v2.34.0/naru-linux-amd64"
+      sha256 "6e30355cc06398d917469a6ae6b3078f7aff46e834603d5d96de178faf816bf8"
     end
   end
 
